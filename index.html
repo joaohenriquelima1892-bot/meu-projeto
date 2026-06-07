@@ -1,0 +1,219 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA no Design Gráfico</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#1e293b,#2563eb);
+    padding:20px;
+}
+
+header h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+header p{
+    font-size:1.3rem;
+    max-width:800px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+    color:#60a5fa;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#60a5fa;
+    margin-bottom:15px;
+}
+
+.matriz{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.box{
+    padding:25px;
+    border-radius:15px;
+}
+
+.positivo{
+    background:#14532d;
+}
+
+.negativo{
+    background:#7f1d1d;
+}
+
+.box ul{
+    margin-top:15px;
+    margin-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.5rem;
+    }
+
+    .matriz{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🎨 IA NO DESIGN GRÁFICO</h1>
+    <p>
+        Como a Inteligência Artificial está transformando a criação visual,
+        aumentando a produtividade e redefinindo o papel do designer moderno.
+    </p>
+</header>
+
+<section>
+    <h2 class="titulo">📌 O Cenário Atual</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Antes</h3>
+            <p>
+                Horas para criar conceitos, remover fundos e produzir layouts.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Agora</h3>
+            <p>
+                Ferramentas de IA realizam tarefas em segundos através de prompts.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Novo Papel</h3>
+            <p>
+                Designers atuam como diretores criativos e estrategistas.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="titulo">🚀 O Futuro Próximo</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Vídeos Automáticos</h3>
+            <p>
+                Criação completa de vídeos a partir de comandos de texto.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Inteligente</h3>
+            <p>
+                Interfaces completas geradas automaticamente.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Marketing Personalizado</h3>
+            <p>
+                Campanhas adaptadas para cada usuário em tempo real.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="titulo">⚖️ Matriz de Impacto</h2>
+
+    <div class="matriz">
+
+        <div class="box positivo">
+            <h3>✅ Possibilidades</h3>
+            <ul>
+                <li>Maior produtividade</li>
+                <li>Design acessível para todos</li>
+                <li>Automação de tarefas repetitivas</li>
+                <li>Criação rápida de variações</li>
+                <li>Redução de custos</li>
+            </ul>
+        </div>
+
+        <div class="box negativo">
+            <h3>⚠️ Limites</h3>
+            <ul>
+                <li>Falta de originalidade genuína</li>
+                <li>Questões de direitos autorais</li>
+                <li>Viés algorítmico</li>
+                <li>Dependência tecnológica</li>
+                <li>Necessidade de supervisão humana</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>Inteligência Artificial & Design Gráfico</h3>
+    <p>O futuro não substitui o designer. Ele potencializa sua criatividade.</p>
+</footer>
+
+</body>
+</html>
+```
